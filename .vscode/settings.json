@@ -1,0 +1,9 @@
+{
+  "git.autorefresh": true,
+  "git.autofetch": true,
+  "git.autofetchPeriod": 60,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000
+}
